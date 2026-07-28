@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/apple/Desktop/KalaravaTech/client/src/components /Users/apple/Desktop/KalaravaTech/client/src/pages /Users/apple/Desktop/KalaravaTech/client/public /Users/apple/Desktop/KalaravaTech/server/routes /Users/apple/Desktop/KalaravaTech/server/data)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node index.js)",
+      "Bash(curl -s http://localhost:5000/api/health)",
+      "Bash(curl -s -X POST http://localhost:5000/api/contact -H \"Content-Type: application/json\" -d '{\"name\":\"Test User\",\"email\":\"test@example.com\",\"message\":\"Hello there\"}')",
+      "Bash(curl -s -X POST http://localhost:5000/api/contact -H \"Content-Type: application/json\" -d '{\"name\":\"\",\"email\":\"bad\",\"message\":\"\"}')",
+      "Bash(kill %1)",
+      "Bash(lsof -i :5000 -sTCP:LISTEN)",
+      "Bash(curl -s http://localhost:5050/api/health)",
+      "Bash(curl -s -X POST http://localhost:5050/api/contact -H \"Content-Type: application/json\" -d '{\"name\":\"Test User\",\"email\":\"test@example.com\",\"message\":\"Hello there\"}')",
+      "Bash(curl -s -X POST http://localhost:5050/api/contact -H \"Content-Type: application/json\" -d '{\"name\":\"\",\"email\":\"bad\",\"message\":\"\"}')",
+      "Read(//tmp/**)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5173/api/health)",
+      "Bash(curl -s -X POST http://localhost:5173/api/contact -H \"Content-Type: application/json\" -d '{\"name\":\"Proxy Test\",\"email\":\"proxy@example.com\",\"message\":\"via vite proxy\"}')"
+    ],
+    "additionalDirectories": [
+      "/Users/apple/Desktop/KalaravaTech/client/src"
+    ]
+  }
+}
